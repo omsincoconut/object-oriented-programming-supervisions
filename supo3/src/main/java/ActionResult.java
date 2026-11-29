@@ -1,0 +1,1 @@
+public record ActionResult (boolean succeded, String petSpeech) { }
